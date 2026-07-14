@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+
+# VS Code settings
+.vscode/
+
+# Test results
+TestResults/
+
+# Generated logs
+**/Logs/
+
+# Generated HTML reports
+**/Reports/*.html
+
+# Generated screenshots
+**/Reports/*.png
+
+# Generated log files
+*.log
